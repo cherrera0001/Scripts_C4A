@@ -1,3 +1,5 @@
+
+
 # ScriptsPython
 
 En este repositorio iré dejando diversos script que pueden ser de utilidad de todos.
@@ -155,7 +157,7 @@ Los parámetros que puedes configurar son:
 
    Ejecución:
     
-         python3 port_scanner.py
+         python3 scanNet.py
 
 
    - Función check_service: Esta función separa la lógica de identificación del servicio, mejorando la claridad del código.
@@ -166,4 +168,3 @@ Los parámetros que puedes configurar son:
    - port_range: Define el rango de puertos a escanear (del 1 al 1024).
    - ip_range: Define el rango de IPs dentro de la subred a escanear (del 1 al 254).
    - timeout: Tiempo de espera para cada intento de conexión.
-
